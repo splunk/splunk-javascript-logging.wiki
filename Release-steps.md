@@ -1,15 +1,12 @@
-# Splunk JavaScript Logging Library Release Instructions
+# Splunk Logging for Javascript Release Instructions
 
 These are instructions on the various steps necessary to cut out a new
-release of the Splunk JavaScript Logging Library. Even though the instructions are public,
-these steps are only meant to be taken by the SDK maintainers.
+release of the Splunk Logging for Javascript. Even though the instructions are public,
+these steps are only meant to be taken by the maintainers.
 
 ### Prerequisites
 
 * Read through all of these release instructions.
-    * Update if necessary. (For example, the version numbers will need updating.)
-    * For updates that could apply to other SDKs as well, update the release instructions page for every other SDK.
-* Update CHANGELOG.md.
 * Verify tests are passing in CI on full test matrix.
 * Run all examples.
 * Remove old temporary branches. This includes feature branches, old release branches, and most branches that have been merged to develop.
@@ -24,7 +21,7 @@ In these instructions `X.Y.Z` refers to the *new* version to be released e.g. 1.
 * Update the version number:
     * Set `version` key in `package.json` to `X.Y.Z`.
       (This needs to be a 3-component string.)
-    * Update all other references to the most recent version (except previous CHANGELOG) including: readme, examples, package.json, splunklogger.js to version `X.Y.Z`
+    * Update all other references to the most recent version (except previous CHANGELOG) including: readme, examples, tests, package.json, splunklogger.js to version `X.Y.Z`
 * Make sure the docs compile properly (and that they contain everything you want)
     * `npm run docs`
     * View local generated docs/ directory in the browser
@@ -39,7 +36,7 @@ In these instructions `X.Y.Z` refers to the *new* version to be released e.g. 1.
 * Sanity check that released version works:
     * Run examples locally using published version from npm
 * Create a ZIP of the SDK and send it to your Docs team:
-    * Make sure the file reflects the current version (for example, `splunk-sdk-javascript-X.Y.Z.zip`).
+    * Make sure the file reflects the current version (for example, `splunk-javascript-logging-X.Y.Z.zip`).
     * Download the ZIP from the [GitHub releases page](https://github.com/splunk/splunk-sdk-javascript/releases).
 * Work with Docs team to:
     * Post ZIP file.
